@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@android:color/white">
+
+    <TextView
+        android:id="@+id/tvRouteTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="From → To"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/tvRouteTimes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Departure • Arrival • Duration"
+        android:textSize="14sp"
+        android:paddingTop="4dp" />
+
+    <TextView
+        android:id="@+id/tvRouteProducts"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="IC5, S9"
+        android:textSize="13sp"
+        android:paddingTop="2dp" />
+</LinearLayout>

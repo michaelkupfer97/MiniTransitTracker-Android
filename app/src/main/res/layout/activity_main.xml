@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- כותרת -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mini Transit Tracker"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingBottom="12dp" />
+
+        <!-- חיפוש Stationboard (תחנה בלבד) -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Departures from a station:"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etStation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Station name (e.g. Zurich)"
+            android:inputType="text" />
+
+        <Button
+            android:id="@+id/btnSearchStation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Search Stationboard"
+            android:layout_marginTop="4dp" />
+
+        <!-- מפריד -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#DDDDDD"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- חיפוש A → B -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Route from A to B:"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etFrom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="From (e.g. Lausanne)"
+            android:inputType="text" />
+
+        <Button
+            android:id="@+id/btnUseMyLocation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Use my location (From)"
+            android:layout_marginTop="8dp"/>
+
+
+        <EditText
+            android:id="@+id/etTo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="To (e.g. Genève)"
+            android:inputType="text" />
+
+        <Button
+            android:id="@+id/btnSearchRoute"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Search Route"
+            android:layout_marginTop="4dp" />
+
+        <!-- מצב טעינה / שגיאה -->
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tvError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#B00020"
+            android:visibility="gone"
+            android:paddingTop="4dp" />
+
+        <!-- RecyclerView לשתי המצבים (נחליף לו adapter) -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+</ScrollView>
